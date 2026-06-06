@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>FortAI</title>
+
+    <!-- GOOGLE FONT -->
+
+    <link
+    rel="preconnect"
+    href="https://fonts.googleapis.com">
+
+    <link
+    rel="preconnect"
+    href="https://fonts.gstatic.com"
+    crossorigin>
+
+    <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+    <!-- MARKDOWN -->
+
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+    <!-- CODE HIGHLIGHT -->
+
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css"/>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <div id="particles-js"></div>
+    <div class="splash-screen">
+
+    <h1>
+        FortAI
+    </h1>
+
+</div>
+
+    <div class="chat-app">
+
+        <!-- SIDEBAR -->
+
+        <div class="sidebar">
+
+            <h1 class="logo">
+                FortAI
+            </h1>
+
+            <button class="new-chat">
+                + New Chat
+            </button>
+
+            <button class="theme-toggle">
+                Toggle Theme
+            </button>
+
+            <button class="clear-chat">
+                Clear Chats
+            </button>
+
+            <h3>
+                Recent Chats
+            </h3>
+<input
+type="text"
+id="searchChat"
+placeholder="Search chats..."
+>
+            <div class="history-list">
+
+                <p>
+                    What is JavaScript?
+                </p>
+
+                <p>
+                    Explain APIs
+                </p>
+
+                <p>
+                    How does AI work?
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- CHAT SECTION -->
+
+        <div class="chat-container">
+
+            <!-- HEADER -->
+
+            <div class="chat-header">
+
+                <h1>
+                    FortAI Assistant
+                </h1>
+
+            </div>
+
+            <!-- CHAT BOX -->
+
+            <div class="chat-box">
+
+                <div class="welcome-screen">
+
+                    <h1>
+                        FortAI
+                    </h1>
+
+                    <p>
+                        Your futuristic AI assistant.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- INPUT AREA -->
+
+            <div class="input-area">
+
+                <textarea
+                id="userInput"
+                placeholder="Ask anything..."
+                rows="1"></textarea>
+
+                <input
+                type="file"
+                id="fileInput">
+
+                <button id="micBtn">
+                    🎤
+                </button>
+
+                <button id="sendBtn">
+                    ➤
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- JAVASCRIPT -->
+<script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+<script type="module" src="js/app.js"></script>
+
+</body>
+<audio
+id="sendSound"
+src="assetssounds/mixkit-game-quick-warning-notification-268.wav">
+</audio>
+
+</html>
